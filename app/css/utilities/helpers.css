@@ -1,0 +1,45 @@
+@utility skeleton {
+   @apply bg-dark-400/60;
+}
+
+@utility custom-scrollbar {
+   &::-webkit-scrollbar {
+      width: 7px;
+      height: 7px;
+   }
+
+   &::-webkit-scrollbar-track {
+      background: transparent;
+   }
+
+   &::-webkit-scrollbar-thumb {
+      background: #1e2833;
+      border-radius: 8px;
+   }
+
+   &::-webkit-scrollbar-thumb:hover {
+      background: #171a34;
+   }
+
+   [data-slot="table-container"] {
+      overflow-y: auto;
+
+      &::-webkit-scrollbar {
+         width: 7px;
+         height: 7px;
+      }
+
+      &::-webkit-scrollbar-track {
+         background: transparent;
+      }
+
+      &::-webkit-scrollbar-thumb {
+         background: #1e2833;
+         border-radius: 8px;
+      }
+
+      &::-webkit-scrollbar-thumb:hover {
+         background: #171a34;
+      }
+   }
+}

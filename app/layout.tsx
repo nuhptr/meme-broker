@@ -1,31 +1,25 @@
 import type { Metadata } from "next"
-import { Geist, Geist_Mono } from "next/font/google"
 
+import { fontVariables } from "@/lib/fonts"
 import "./globals.css"
-import Header from "@/components/header"
 
-const geistSans = Geist({
-    variable: "--font-geist-sans",
-    subsets: ["latin"],
-})
-
-const geistMono = Geist_Mono({
-    variable: "--font-geist-mono",
-    subsets: ["latin"],
-})
+import Header from "@/views/components/header"
 
 export const metadata: Metadata = {
-    title: "Meme Broker",
-    description: "Crypto screneer app with a built-in High-Frequency Terminal and Dashboard",
+   title: {
+      default: "Meme Broker",
+      template: "%s | Meme Broker",
+   },
+   description: "Crypto screener app with a built-in High-Frequency Terminal and Dashboard",
 }
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
-    return (
-        <html lang="en" className={`${geistSans.variable} ${geistMono.variable} h-full antialiased dark`}>
-            <body className="min-h-full flex flex-col">
-                <Header />
-                {children}
-            </body>
-        </html>
-    )
+   return (
+      <html lang="en" className={`${fontVariables} h-full antialiased dark`}>
+         <body className="min-h-full flex flex-col">
+            <Header />
+            {children}
+         </body>
+      </html>
+   )
 }

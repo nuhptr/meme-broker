@@ -1,0 +1,20 @@
+# Dependencies & lockfiles
+node_modules
+bun.lock
+
+# Next.js & build outputs
+.next
+out
+build
+coverage
+.vercel
+
+# Generated & environment files
+next-env.d.ts
+*.tsbuildinfo
+.env*
+*.md
+
+# Static assets & OS files
+public
+.DS_Store
